@@ -1,47 +1,71 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/stylesheet.css">
+  <link rel="icon" href="img/f1.png" type="image/x-icon">
+  <title>Página do David</title>
+</head>
+<body>
 
-    <head>
-        <meta charset="utf-8">
-        <link rel="stylesheet" href="css/stylesheet.css">
-        <link rel="icon" href="img/f1.png" type="image/x-icon">
-        <title>Página do David</title>
-    </head>
+  <header>
+    <div class="header-inner">
+      <span class="terminal-prompt">david@portfolio:~$</span>
+      <h1>Olá, Humanos.</h1>
+      <p class="header-sub">Desenvolvedor · Segurança · Hardware · Banco de Dados</p>
+    </div>
+  </header>
 
-    <body>
-        <br>
-        <h1 style="text-align: center;">Olá Humanos.</h1>
-        <br>
-        <h2>Está é uma página para me apresenter, um prazer.</h2>
-        <br>
-        <img src="img/eu-vou.png" alt="eu irei" width="500" height="500">
+  <nav>
+    <ul>
+      <li><a href="#sobre">// sobre</a></li>
+      <li><a href="#objetivo">// objetivo</a></li>
+      <li><a href="#contato">// contato</a></li>
+    </ul>
+  </nav>
 
-        <p>Sou um rapaz que desde novo sempre gostei de tecnologia, <br>
-        sempre fui aquele muleque que sabia concertar o que quer que seja envolvendo tecnologia,<br>
-        então por esse interesse e esse costume que eu acabei de interessando pelo desenvolvimento,<br>
-        e com ele veio um dominó que caiu em cibersegurança, hardware, banco de dados e afins. <br>
-        </p>
+  <main>
 
-        <p>
-            Espero desse curso conseguir conhecimento técnico necessário e boas conexões <br>
-            para alavancar a minha carreira nesse vasto mundo da T.I.
-        </p>
+    <section id="sobre">
+      <h2>&gt; Quem sou eu</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Sou um rapaz que desde novo sempre gostei de tecnologia,
+            sempre fui aquele muleque que sabia concertar o que quer que seja envolvendo tecnologia,
+            então por esse interesse e esse costume que eu acabei me interessando pelo desenvolvimento,
+            e com ele veio um dominó que caiu em cibersegurança, hardware, banco de dados e afins.
+          </p>
+        </div>
+        <div class="about-img">
+          <img src="img/eu-vou.png" alt="foto do David" width="200" height="200">
+        </div>
+      </div>
+    </section>
 
-        <p>
-            Site do meu portifólio (<a href="https://github.com/DavidRodriguesDev">GitHub</a>)
-        </p>
+    <section id="objetivo">
+      <h2>&gt; Objetivo</h2>
+      <p>
+        Espero desse curso conseguir o conhecimento técnico necessário e boas conexões
+        para alavancar a minha carreira nesse vasto mundo da T.I.
+      </p>
+    </section>
 
+    <section id="contato">
+      <h2>&gt; Contato &amp; Portfólio</h2>
+      <p>
+        Confira meu portfólio em:
+        <a href="https://github.com/DavidRodriguesDev" target="_blank">GitHub → DavidRodriguesDev</a>
+      </p>
+    </section>
 
-        <script src="scripts/script.js"></script>
-    </body>
+  </main>
 
+  <footer>
+    <p>© 2025 David Rodrigues</p>
+  </footer>
 
-
-
-
-
-
-
-
-
+  <script src="scripts/script.js"></script>
+</body>
 </html>
